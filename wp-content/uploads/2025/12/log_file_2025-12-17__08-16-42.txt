@@ -1,0 +1,181 @@
+
+---Upload files---
+Redux file was not uploaded. Error: No file provided.
+
+---Upload files---
+The import files were successfully uploaded!
+Initial max execution time = 12000000
+Files info:
+Site URL = http://localhost/wordpress1
+Data file = C:\xampp\htdocs\wordpress1/wp-content/uploads/2025/12/contents-demo.xml
+Widget file = C:\xampp\htdocs\wordpress1/wp-content/uploads/2025/12/widget-settings.json
+Customizer file = C:\xampp\htdocs\wordpress1/wp-content/uploads/2025/12/customizer-data.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+[WARNING] Failed to import project-cat Design
+[WARNING] Failed to import project-cat Development
+[WARNING] Failed to import project-cat Marketing
+[WARNING] Failed to import project-cat Software
+[WARNING] Failed to import "Author Info": Invalid post type acf-field-group
+[WARNING] Failed to import "Written by": Invalid post type acf-field
+[WARNING] Failed to import "Facebook": Invalid post type acf-field
+[WARNING] Failed to import "Twitter": Invalid post type acf-field
+[WARNING] Failed to import "Linkedin": Invalid post type acf-field
+[WARNING] Failed to import "Instagram": Invalid post type acf-field
+[WARNING] Failed to import "Youtube": Invalid post type acf-field
+[WARNING] Failed to import "Gallery Post Formatted": Invalid post type acf-field-group
+[WARNING] Failed to import "Gallery Images": Invalid post type acf-field
+[WARNING] Failed to import "Page Info": Invalid post type acf-field-group
+[WARNING] Failed to import "Is it invisible breadcrumb?": Invalid post type acf-field
+[WARNING] Failed to import "Is it invisible Footer?": Invalid post type acf-field
+[WARNING] Failed to import "Breadcrumb Background Image": Invalid post type acf-field
+[WARNING] Failed to import "Enable Secondary Logo": Invalid post type acf-field
+[WARNING] Failed to import "Header Style": Invalid post type acf-field
+[WARNING] Failed to import "Footer Style": Invalid post type acf-field
+[WARNING] Failed to import "Post Formatted": Invalid post type acf-field-group
+[WARNING] Failed to import "Fromate Link": Invalid post type acf-field
+
+
+------
+New AJAX call!
+[WARNING] Failed to import project-cat Design
+[WARNING] Failed to import project-cat Development
+[WARNING] Failed to import project-cat Marketing
+[WARNING] Failed to import project-cat Software
+[WARNING] Failed to import "Author Info": Invalid post type acf-field-group
+[WARNING] Failed to import "Written by": Invalid post type acf-field
+[WARNING] Failed to import "Facebook": Invalid post type acf-field
+[WARNING] Failed to import "Twitter": Invalid post type acf-field
+[WARNING] Failed to import "Linkedin": Invalid post type acf-field
+[WARNING] Failed to import "Instagram": Invalid post type acf-field
+[WARNING] Failed to import "Youtube": Invalid post type acf-field
+[WARNING] Failed to import "Gallery Post Formatted": Invalid post type acf-field-group
+[WARNING] Failed to import "Gallery Images": Invalid post type acf-field
+[WARNING] Failed to import "Page Info": Invalid post type acf-field-group
+[WARNING] Failed to import "Is it invisible breadcrumb?": Invalid post type acf-field
+[WARNING] Failed to import "Is it invisible Footer?": Invalid post type acf-field
+[WARNING] Failed to import "Breadcrumb Background Image": Invalid post type acf-field
+[WARNING] Failed to import "Enable Secondary Logo": Invalid post type acf-field
+[WARNING] Failed to import "Header Style": Invalid post type acf-field
+[WARNING] Failed to import "Footer Style": Invalid post type acf-field
+[WARNING] Failed to import "Post Formatted": Invalid post type acf-field-group
+[WARNING] Failed to import "Fromate Link": Invalid post type acf-field
+
+
+------
+New AJAX call!
+[WARNING] Failed to import project-cat Design
+[WARNING] Failed to import project-cat Development
+[WARNING] Failed to import project-cat Marketing
+[WARNING] Failed to import project-cat Software
+[WARNING] Failed to import "Author Info": Invalid post type acf-field-group
+[WARNING] Failed to import "Written by": Invalid post type acf-field
+[WARNING] Failed to import "Facebook": Invalid post type acf-field
+[WARNING] Failed to import "Twitter": Invalid post type acf-field
+[WARNING] Failed to import "Linkedin": Invalid post type acf-field
+[WARNING] Failed to import "Instagram": Invalid post type acf-field
+[WARNING] Failed to import "Youtube": Invalid post type acf-field
+[WARNING] Failed to import "Gallery Post Formatted": Invalid post type acf-field-group
+[WARNING] Failed to import "Gallery Images": Invalid post type acf-field
+[WARNING] Failed to import "Page Info": Invalid post type acf-field-group
+[WARNING] Failed to import "Is it invisible breadcrumb?": Invalid post type acf-field
+[WARNING] Failed to import "Is it invisible Footer?": Invalid post type acf-field
+[WARNING] Failed to import "Breadcrumb Background Image": Invalid post type acf-field
+[WARNING] Failed to import "Enable Secondary Logo": Invalid post type acf-field
+[WARNING] Failed to import "Header Style": Invalid post type acf-field
+[WARNING] Failed to import "Footer Style": Invalid post type acf-field
+[WARNING] Failed to import "Post Formatted": Invalid post type acf-field-group
+[WARNING] Failed to import "Fromate Link": Invalid post type acf-field
+
+
+------
+New AJAX call!
+[WARNING] Failed to import project-cat Design
+[WARNING] Failed to import project-cat Development
+[WARNING] Failed to import project-cat Marketing
+[WARNING] Failed to import project-cat Software
+[WARNING] Failed to import "Author Info": Invalid post type acf-field-group
+[WARNING] Failed to import "Written by": Invalid post type acf-field
+[WARNING] Failed to import "Facebook": Invalid post type acf-field
+[WARNING] Failed to import "Twitter": Invalid post type acf-field
+[WARNING] Failed to import "Linkedin": Invalid post type acf-field
+[WARNING] Failed to import "Instagram": Invalid post type acf-field
+[WARNING] Failed to import "Youtube": Invalid post type acf-field
+[WARNING] Failed to import "Gallery Post Formatted": Invalid post type acf-field-group
+[WARNING] Failed to import "Gallery Images": Invalid post type acf-field
+[WARNING] Failed to import "Page Info": Invalid post type acf-field-group
+[WARNING] Failed to import "Is it invisible breadcrumb?": Invalid post type acf-field
+[WARNING] Failed to import "Is it invisible Footer?": Invalid post type acf-field
+[WARNING] Failed to import "Breadcrumb Background Image": Invalid post type acf-field
+[WARNING] Failed to import "Enable Secondary Logo": Invalid post type acf-field
+[WARNING] Failed to import "Header Style": Invalid post type acf-field
+[WARNING] Failed to import "Footer Style": Invalid post type acf-field
+[WARNING] Failed to import "Post Formatted": Invalid post type acf-field-group
+[WARNING] Failed to import "Fromate Link": Invalid post type acf-field
+
+
+------
+New AJAX call!
+[WARNING] Failed to import project-cat Design
+[WARNING] Failed to import project-cat Development
+[WARNING] Failed to import project-cat Marketing
+[WARNING] Failed to import project-cat Software
+[WARNING] Failed to import "Author Info": Invalid post type acf-field-group
+[WARNING] Failed to import "Written by": Invalid post type acf-field
+[WARNING] Failed to import "Facebook": Invalid post type acf-field
+[WARNING] Failed to import "Twitter": Invalid post type acf-field
+[WARNING] Failed to import "Linkedin": Invalid post type acf-field
+[WARNING] Failed to import "Instagram": Invalid post type acf-field
+[WARNING] Failed to import "Youtube": Invalid post type acf-field
+[WARNING] Failed to import "Gallery Post Formatted": Invalid post type acf-field-group
+[WARNING] Failed to import "Gallery Images": Invalid post type acf-field
+[WARNING] Failed to import "Page Info": Invalid post type acf-field-group
+[WARNING] Failed to import "Is it invisible breadcrumb?": Invalid post type acf-field
+[WARNING] Failed to import "Is it invisible Footer?": Invalid post type acf-field
+[WARNING] Failed to import "Breadcrumb Background Image": Invalid post type acf-field
+[WARNING] Failed to import "Enable Secondary Logo": Invalid post type acf-field
+[WARNING] Failed to import "Header Style": Invalid post type acf-field
+[WARNING] Failed to import "Footer Style": Invalid post type acf-field
+[WARNING] Failed to import "Post Formatted": Invalid post type acf-field-group
+[WARNING] Failed to import "Fromate Link": Invalid post type acf-field
+
+
+---Importing widgets---
+Blog Sidebar : 
+
+Search - Search - Imported
+Recent Posts - Recent Posts - Imported
+Categories - No Title - Imported
+Tag Cloud - No Title - Imported
+
+Footer widget no. 1 : 
+
+Block - No Title - Widget already exists
+Block - No Title - Widget already exists
+
+footer-2-1 : Sidebar does not exist in theme (moving widget to Inactive)
+
+solutek_info_widget - No Title - Site does not support widget
+
+footer-2-2 : Sidebar does not exist in theme (moving widget to Inactive)
+
+Navigation Menu - Useful Links - Imported to Inactive
+
+footer-2-3 : Sidebar does not exist in theme (moving widget to Inactive)
+
+Navigation Menu - Services - Imported to Inactive
+
+footer-2-4 : Sidebar does not exist in theme (moving widget to Inactive)
+
+solutek_subscriber_widget - Newsletter - Site does not support widget
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+

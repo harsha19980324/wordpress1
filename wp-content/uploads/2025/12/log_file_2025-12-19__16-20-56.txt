@@ -1,0 +1,48 @@
+
+---Downloaded files---
+The import files for: Home were successfully downloaded!
+Initial max execution time = 12000000
+Files info:
+Site URL = http://localhost/wordpress1
+Data file = C:\xampp\htdocs\wordpress1/wp-content/themes/solutek//sample-data/contents-demo.xml
+Widget file = C:\xampp\htdocs\wordpress1/wp-content/themes/solutek//sample-data/widget-settings.json
+Customizer file = C:\xampp\htdocs\wordpress1/wp-content/themes/solutek//sample-data/customizer-data.dat
+Redux files:
+not defined!
+
+---Importing widgets---
+Blog Sidebar : 
+
+Search - Search - Widget already exists
+Recent Posts - Recent Posts - Widget already exists
+Categories - No Title - Widget already exists
+Tag Cloud - No Title - Widget already exists
+
+Footer widget no. 1 : 
+
+Block - No Title - Widget already exists
+Block - No Title - Widget already exists
+
+Footer Style 2 : 1 : 
+
+Solutek Info - No Title - Widget already exists
+
+Footer Style 2 : 2 : 
+
+Navigation Menu - Useful Links - Widget already exists
+
+Footer Style 2 : 3 : 
+
+Navigation Menu - Services - Widget already exists
+
+Footer Style 2 : 4 : 
+
+Footer Subscriber - Newsletter - Widget already exists
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+

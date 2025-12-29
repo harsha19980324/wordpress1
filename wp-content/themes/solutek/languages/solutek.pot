@@ -1,0 +1,824 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Solutek\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-26 14:24+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.5.5\n"
+"X-Domain: solutek"
+
+#: comments.php:26
+msgid " Comment "
+msgstr ""
+
+#: comments.php:26
+msgid " Comments"
+msgstr ""
+
+#: inc/kirki-customizer.php:301 inc/kirki-customizer.php:310
+#: inc/kirki-customizer.php:319 inc/kirki-customizer.php:328
+#: inc/kirki-customizer.php:369 inc/kirki-customizer.php:385
+#: inc/kirki-customizer.php:401 inc/kirki-customizer.php:417
+#: inc/kirki-customizer.php:433 inc/kirki-customizer.php:516
+#: inc/kirki-customizer.php:929 inc/kirki-customizer.php:962
+#: inc/kirki-customizer.php:988 inc/kirki-customizer.php:997
+#: inc/kirki-customizer.php:1006 inc/kirki-customizer.php:1015
+#: inc/kirki-customizer.php:1024 inc/template-helper.php:150
+#: inc/template-helper.php:151 inc/template-helper.php:152
+#: inc/template-helper.php:172 inc/template-helper.php:173
+#: inc/template-helper.php:174 inc/template-helper.php:175
+#: inc/template-helper.php:176 inc/template-helper.php:201
+#: inc/template-helper.php:202 inc/template-helper.php:203
+#: inc/template-helper.php:204 inc/template-helper.php:205
+#: template-parts/footer/footer-2.php:54 template-parts/footer/footer-2.php:56
+#: template-parts/header/header-1.php:15 template-parts/header/header-2.php:15
+#: template-parts/header/header-3.php:15
+#: template-parts/header/header-side-info.php:23
+#: template-parts/header/header-side-info.php:24
+#: template-parts/header/header-side-info.php:25
+#: template-parts/header/header-side-info.php:26
+msgid "#"
+msgstr ""
+
+#: comments.php:53
+msgid "&larr; Older "
+msgstr ""
+
+#: inc/kirki-customizer.php:227 template-parts/header/header-3.php:18
+#: template-parts/header/header-side-info.php:14
+msgid "+44 454 7800 112"
+msgstr ""
+
+#: inc/kirki-customizer.php:887 template-parts/footer/footer-2.php:50
+msgid "+44 920 090 505"
+msgstr ""
+
+#: template-parts/header/header-3.php:20
+msgid "1321 Gateway Atlantic City, Florida, 54012"
+msgstr ""
+
+#: 404.php:19 inc/kirki-customizer.php:1069
+msgid "404"
+msgstr ""
+
+#: inc/kirki-customizer.php:1083
+msgid "404 Link Text"
+msgstr ""
+
+#: inc/kirki-customizer.php:108
+msgid "404 Page"
+msgstr ""
+
+#: inc/kirki-customizer.php:1067
+msgid "404 Text"
+msgstr ""
+
+#: template-parts/header/header-side-info.php:16
+msgid "50 Wall Street Suite, 44150 Ohio, United States"
+msgstr ""
+
+#: inc/kirki-customizer.php:554
+msgid "9.00 am - 5.00 pm"
+msgstr ""
+
+#: functions.php:240
+msgid "<i class=\"fas fa-reply-all\"></i> Reply"
+msgstr ""
+
+#: inc/kirki-customizer.php:536 inc/kirki-customizer.php:852
+msgid "Address"
+msgstr ""
+
+#: inc/kirki-customizer.php:284 template-parts/header/header-side-info.php:21
+msgid ""
+"At vero eos et accusamus et iusto odio as part dignissimos ducimus qui "
+"blandit."
+msgstr ""
+
+#: inc/kirki-customizer.php:1085
+msgid "Back To Home"
+msgstr ""
+
+#: 404.php:21
+msgid "Back to home"
+msgstr ""
+
+#: inc/kirki-customizer.php:156
+msgid "Back to Top ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:818
+msgid "Background Image"
+msgstr ""
+
+#: inc/kirki-customizer.php:748 inc/common/solutek-breadcrumb.php:19
+#: inc/common/solutek-breadcrumb.php:23
+msgid "Blog"
+msgstr ""
+
+#: inc/kirki-customizer.php:685
+msgid "Blog Author Meta ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:659
+msgid "Blog Button ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:737
+msgid "Blog Button text"
+msgstr ""
+
+#: inc/kirki-customizer.php:672
+msgid "Blog Category Meta ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:711
+msgid "Blog Comments Meta ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:698
+msgid "Blog Date Meta ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:757
+msgid "Blog Details"
+msgstr ""
+
+#: inc/kirki-customizer.php:755
+msgid "Blog Details Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:76
+msgid "Blog Setting"
+msgstr ""
+
+#: inc/common/solutek-widgets.php:16
+msgid "Blog Sidebar"
+msgstr ""
+
+#: inc/kirki-customizer.php:746
+msgid "Blog Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:1101
+msgid "Body Font"
+msgstr ""
+
+#: inc/kirki-customizer.php:835 inc/kirki-customizer.php:868
+msgid "Brand Image"
+msgstr ""
+
+#: inc/kirki-customizer.php:619 inc/kirki-customizer.php:620
+msgid "Breadcrumb Background Image"
+msgstr ""
+
+#: inc/kirki-customizer.php:627
+msgid "Breadcrumb BG Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:637
+msgid "Breadcrumb Info switch"
+msgstr ""
+
+#: inc/kirki-customizer.php:68
+msgid "Breadcrumb Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:505
+msgid "Button Name"
+msgstr ""
+
+#: inc/kirki-customizer.php:514
+msgid "Button URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:927
+msgid "Button URL One"
+msgstr ""
+
+#: inc/kirki-customizer.php:960
+msgid "Button URL Two"
+msgstr ""
+
+#: comments.php:118
+msgid "Cancel reply"
+msgstr ""
+
+#: inc/kirki-customizer.php:772
+msgid "Choose Footer Style"
+msgstr ""
+
+#: inc/template-helper.php:89
+msgid "CIN"
+msgstr ""
+
+#: inc/kirki-customizer.php:100
+msgid "Color Setting"
+msgstr ""
+
+#: comments.php:50
+msgid "Comment navigation"
+msgstr ""
+
+#: inc/kirki-customizer.php:218 template-parts/header/header-side-info.php:13
+msgid "Contact Us"
+msgstr ""
+
+#: inc/kirki-customizer.php:901
+msgid "CopyRight"
+msgstr ""
+
+#: inc/kirki-customizer.php:169
+msgid "Cursor Effect ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:149 inc/kirki-customizer.php:162
+#: inc/kirki-customizer.php:175 inc/kirki-customizer.php:199
+#: inc/kirki-customizer.php:258 inc/kirki-customizer.php:359
+#: inc/kirki-customizer.php:497 inc/kirki-customizer.php:529
+#: inc/kirki-customizer.php:643 inc/kirki-customizer.php:665
+#: inc/kirki-customizer.php:678 inc/kirki-customizer.php:691
+#: inc/kirki-customizer.php:704 inc/kirki-customizer.php:717
+#: inc/kirki-customizer.php:730 inc/kirki-customizer.php:809
+msgid "Disable"
+msgstr ""
+
+#: inc/kirki-customizer.php:854 template-parts/footer/footer-2.php:47
+msgid "Elevating Customer Experience."
+msgstr ""
+
+#: inc/kirki-customizer.php:544
+msgid "Email"
+msgstr ""
+
+#: inc/kirki-customizer.php:234
+msgid "Email Address"
+msgstr ""
+
+#: inc/kirki-customizer.php:148 inc/kirki-customizer.php:161
+#: inc/kirki-customizer.php:174 inc/kirki-customizer.php:198
+#: inc/kirki-customizer.php:257 inc/kirki-customizer.php:358
+#: inc/kirki-customizer.php:496 inc/kirki-customizer.php:528
+#: inc/kirki-customizer.php:642 inc/kirki-customizer.php:664
+#: inc/kirki-customizer.php:677 inc/kirki-customizer.php:690
+#: inc/kirki-customizer.php:703 inc/kirki-customizer.php:716
+#: inc/kirki-customizer.php:729 inc/kirki-customizer.php:808
+msgid "Enable"
+msgstr ""
+
+#: inc/template-helper.php:56
+msgid "English"
+msgstr ""
+
+#: comments.php:82
+msgid "Enter Email"
+msgstr ""
+
+#: comments.php:81
+msgid "Enter Name"
+msgstr ""
+
+#: comments.php:83
+msgid "Enter Website"
+msgstr ""
+
+#: comments.php:96
+msgid "Enter Your Comment"
+msgstr ""
+
+#: inc/kirki-customizer.php:600
+msgid "Enter your item link"
+msgstr ""
+
+#: inc/kirki-customizer.php:594
+msgid "Enter your item name ex : fa-facebook-f"
+msgstr ""
+
+#: inc/kirki-customizer.php:1265
+msgid "Event Slug"
+msgstr ""
+
+#: inc/kirki-customizer.php:574 template-parts/header/header-3.php:24
+msgid "fa-facebook-f"
+msgstr ""
+
+#: inc/kirki-customizer.php:582 template-parts/header/header-3.php:32
+msgid "fa-linkedin-in"
+msgstr ""
+
+#: inc/kirki-customizer.php:586 template-parts/header/header-3.php:36
+msgid "fa-pinterest-p"
+msgstr ""
+
+#: inc/kirki-customizer.php:578 template-parts/header/header-3.php:28
+msgid "fa-twitter"
+msgstr ""
+
+#: inc/kirki-customizer.php:367
+msgid "Facebook URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:986
+msgid "Facebook Url"
+msgstr ""
+
+#: inc/kirki-customizer.php:299
+msgid "Fcebook URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:911
+msgid "Footer Button One"
+msgstr ""
+
+#: inc/kirki-customizer.php:944
+msgid "Footer Button Two"
+msgstr ""
+
+#: inc/common/solutek-widgets.php:32
+#, php-format
+msgid "Footer Column %1$s"
+msgstr ""
+
+#: inc/kirki-customizer.php:84
+msgid "Footer Settings"
+msgstr ""
+
+#: inc/kirki-customizer.php:92
+msgid "Footer Social"
+msgstr ""
+
+#: inc/common/solutek-widgets.php:47 inc/common/solutek-widgets.php:49
+#, php-format
+msgid "Footer Style 2 : %1$s"
+msgstr ""
+
+#: inc/kirki-customizer.php:803
+msgid "Footer Style 2 On/Off"
+msgstr ""
+
+#: inc/common/solutek-widgets.php:30
+#, php-format
+msgid "Footer widget no. %1$s"
+msgstr ""
+
+#: inc/kirki-customizer.php:507 template-parts/header/header-1.php:14
+#: template-parts/header/header-2.php:14 template-parts/header/header-3.php:14
+msgid "Get A Quote Now"
+msgstr ""
+
+#. If there are characters in your language that are not supported
+#. by chosen font(s), translate this to 'off'. Do not translate into your own language.
+#: inc/common/solutek-scripts.php:75
+msgctxt "Google font: on or off"
+msgid "on"
+msgstr ""
+
+#: inc/template-helper.php:88
+msgid "GRE"
+msgstr ""
+
+#: inc/kirki-customizer.php:473
+msgid "Header Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:491
+msgid "Header Right Button On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:36
+msgid "Header Right Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:482
+msgid "Header Secondary Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:52
+msgid "Header Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:60 inc/kirki-customizer.php:570
+msgid "Header Social"
+msgstr ""
+
+#: inc/kirki-customizer.php:1123
+msgid "Heading h1 Fonts"
+msgstr ""
+
+#: inc/kirki-customizer.php:1145
+msgid "Heading h2 Fonts"
+msgstr ""
+
+#: inc/kirki-customizer.php:1167
+msgid "Heading h3 Fonts"
+msgstr ""
+
+#: inc/kirki-customizer.php:1189
+msgid "Heading h4 Fonts"
+msgstr ""
+
+#: inc/kirki-customizer.php:1211
+msgid "Heading h5 Fonts"
+msgstr ""
+
+#: inc/kirki-customizer.php:1233
+msgid "Heading h6 Fonts"
+msgstr ""
+
+#: inc/class-navwalker.php:366
+msgid "Home"
+msgstr ""
+
+#. URI of the theme
+msgid "https://solutek-wp.laralink.com/"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://themeforest.net/user/themeservices"
+msgstr ""
+
+#: template-parts/footer/footer-2.php:71 template-parts/footer/footer-2.php:83
+msgid "Icon"
+msgstr ""
+
+#: inc/template-functions.php:93
+msgid "Image Alt Text"
+msgstr ""
+
+#: inc/template-helper.php:86
+msgid "IND"
+msgstr ""
+
+#: inc/kirki-customizer.php:546 template-parts/header/header-3.php:19
+msgid "infodesk@solutek.net"
+msgstr ""
+
+#: inc/kirki-customizer.php:236 template-parts/header/header-side-info.php:15
+msgid "infotech@solutek.com"
+msgstr ""
+
+#: inc/kirki-customizer.php:317 inc/kirki-customizer.php:399
+msgid "Instagram URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:1013
+msgid "Instagram Url"
+msgstr ""
+
+#: template-parts/content-none.php:43
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: comments.php:116
+msgid "Leave a Reply"
+msgstr ""
+
+#: comments.php:117
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: inc/kirki-customizer.php:599
+msgid "Link URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:326 inc/kirki-customizer.php:415
+msgid "Linkedin URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:1004
+msgid "Linkedin Url"
+msgstr ""
+
+#: comments.php:111
+msgid "Log out of this account"
+msgstr ""
+
+#: comments.php:111
+msgid "Log out?"
+msgstr ""
+
+#: comments.php:105
+msgid "logged in"
+msgstr ""
+
+#: comments.php:111
+msgid "Logged in as"
+msgstr ""
+
+#: inc/template-helper.php:110 inc/template-helper.php:114
+#: inc/template-helper.php:127 inc/template-helper.php:139
+msgid "Logo"
+msgstr ""
+
+#: functions.php:48
+msgid "Main Menu"
+msgstr ""
+
+#: inc/kirki-customizer.php:344
+msgid "Mobile Menu Logo Dark"
+msgstr ""
+
+#: inc/kirki-customizer.php:593
+msgid "Name"
+msgstr ""
+
+#: inc/kirki-customizer.php:538
+msgid "New market Sandigo - California"
+msgstr ""
+
+#: comments.php:56
+msgid "Newer &rarr;"
+msgstr ""
+
+#: inc/kirki-customizer.php:282
+msgid "Newsletter Description"
+msgstr ""
+
+#: inc/kirki-customizer.php:252
+msgid "Newsletter ON/OFF"
+msgstr ""
+
+#: single.php:49
+msgid "Next Post"
+msgstr ""
+
+#: inc/kirki-customizer.php:1075
+msgid "Not Found Title"
+msgstr ""
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr ""
+
+#: inc/kirki-customizer.php:885
+msgid "Number"
+msgstr ""
+
+#: inc/kirki-customizer.php:243
+msgid "Office Address"
+msgstr ""
+
+#: inc/kirki-customizer.php:1267
+msgid "ourevent"
+msgstr ""
+
+#: inc/kirki-customizer.php:1276
+msgid "ourportfolio"
+msgstr ""
+
+#: template-parts/content-page.php:9
+msgid "Page"
+msgstr ""
+
+#: inc/common/solutek-breadcrumb.php:38
+msgid "Page not Found"
+msgstr ""
+
+#. Name of the template
+#: page-sidebar.php:3
+msgid "Page Sidebar"
+msgstr ""
+
+#: template-parts/content-audio.php:37 template-parts/content-gallery.php:38
+#: template-parts/content-image.php:35 template-parts/content-page.php:5
+#: template-parts/content-search.php:36 template-parts/content-video.php:40
+#: template-parts/content.php:36
+msgid "Pages:"
+msgstr ""
+
+#: inc/kirki-customizer.php:225
+msgid "Phone Number"
+msgstr ""
+
+#: inc/kirki-customizer.php:308
+msgid "Pinterest URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:1274
+msgid "Portfolio Slug"
+msgstr ""
+
+#: comments.php:100 comments.php:119
+msgid "Post Comment"
+msgstr ""
+
+#: inc/template-functions.php:42
+msgid "Post Tags :"
+msgstr ""
+
+#: inc/kirki-customizer.php:143
+msgid "Preloader ON/OFF"
+msgstr ""
+
+#: single.php:38
+msgid "Prev Post"
+msgstr ""
+
+#: inc/kirki-customizer.php:913 template-parts/footer/footer-2.php:53
+msgid "Privacy Policy"
+msgstr ""
+
+#: inc/kirki-customizer.php:739 template-parts/blog/blog-btn.php:11
+msgid "Read More"
+msgstr ""
+
+#. 1: link to WP admin new post page.
+#: template-parts/content-none.php:24
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: functions.php:294 template-parts/header/header-side-info.php:55
+msgid "Search"
+msgstr ""
+
+#: inc/common/solutek-breadcrumb.php:35
+msgid "Search Results for : "
+msgstr ""
+
+#: search.php:26
+msgid "Search Results For:"
+msgstr ""
+
+#: inc/kirki-customizer.php:1050
+msgid "Secondary Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:459 inc/kirki-customizer.php:775
+#: inc/kirki-customizer.php:791
+msgid "Select an option..."
+msgstr ""
+
+#: inc/kirki-customizer.php:457
+msgid "Select Header Style"
+msgstr ""
+
+#: inc/kirki-customizer.php:724
+msgid "Show Blog Share"
+msgstr ""
+
+#: inc/kirki-customizer.php:353
+msgid "Show Mobile Menu Social"
+msgstr ""
+
+#: inc/kirki-customizer.php:216
+msgid "Side Contact Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:206
+msgid "Side Info Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:193
+msgid "Side Info ON/OFF"
+msgstr ""
+
+#: inc/kirki-customizer.php:44
+msgid "Side Info Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:266
+msgid "Side Newsletter Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:523
+msgid "Sidebar On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:124
+msgid "Slug Settings"
+msgstr ""
+
+#: template-parts/content-audio.php:55 template-parts/content-gallery.php:56
+#: template-parts/content-image.php:53 template-parts/content-search.php:54
+#: template-parts/content-video.php:58 template-parts/content.php:54
+msgid "Social Share :"
+msgstr ""
+
+#. Name of the theme
+msgid "Solutek"
+msgstr ""
+
+#. Description of the theme
+msgid "Solutek - Technology &amp; IT Solution WordPress Theme"
+msgstr ""
+
+#: inc/kirki-customizer.php:21
+msgid "Solutek Customizer"
+msgstr ""
+
+#: inc/kirki-customizer.php:28
+msgid "Solutek Default Setting"
+msgstr ""
+
+#: template-parts/content-none.php:37
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: 404.php:20 inc/kirki-customizer.php:1077
+msgid "Sorry, the page you are looking for could not be found"
+msgstr ""
+
+#: inc/template-helper.php:87
+msgid "SPA"
+msgstr ""
+
+#: inc/kirki-customizer.php:268 template-parts/header/header-side-info.php:20
+msgid "Subscribe"
+msgstr ""
+
+#: inc/kirki-customizer.php:946 template-parts/footer/footer-2.php:55
+msgid "Supports"
+msgstr ""
+
+#: inc/kirki-customizer.php:431
+msgid "Telegram URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:1040
+msgid "Theme Color"
+msgstr ""
+
+#. Author of the theme
+msgid "ThemeServices"
+msgstr ""
+
+#: inc/kirki-customizer.php:628
+msgid "This is a Breadcrumb bg color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1051
+msgid "This is a Secondary color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1041
+msgid "This is a Theme color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:552
+msgid "Time"
+msgstr ""
+
+#: comments.php:105
+msgid "to post a comment."
+msgstr ""
+
+#: inc/kirki-customizer.php:383
+msgid "Twitter URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:995
+msgid "Twitter Url"
+msgstr ""
+
+#: inc/kirki-customizer.php:116
+msgid "Typography Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:819 inc/kirki-customizer.php:836
+#: inc/kirki-customizer.php:869
+msgid "Upload Your Image"
+msgstr ""
+
+#: inc/kirki-customizer.php:474 inc/kirki-customizer.php:483
+msgid "Upload Your Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:207 inc/kirki-customizer.php:345
+msgid "Upload Your Logo."
+msgstr ""
+
+#: inc/kirki-customizer.php:788
+msgid "Widget Number"
+msgstr ""
+
+#: inc/kirki-customizer.php:796
+msgid "Widget Number 2"
+msgstr ""
+
+#: inc/kirki-customizer.php:795
+msgid "Widget Number 3"
+msgstr ""
+
+#: comments.php:105
+msgid "You must be"
+msgstr ""
+
+#: inc/kirki-customizer.php:1022
+msgid "Youtube Url"
+msgstr ""
